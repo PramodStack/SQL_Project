@@ -27,6 +27,7 @@ HAVING
 ORDER BY
     Average_Salary DESC,
     Demand_count DESC
+limit 10
 
 
 /*
